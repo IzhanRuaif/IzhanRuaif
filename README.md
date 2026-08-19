@@ -269,26 +269,6 @@ Independently owned the full development lifecycle of a responsive, SEO-optimize
 
 <br/>
 
-## ⟡ GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=IzhanRuaif&theme=radical&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="60%"/>
-
-</div>
-
-<br/>
-
-## ⟡ Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IzhanRuaif&theme=redical&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=ffffff&hide_border=true" width="100%"/>
-
-</div>
-
-<br/>
-
 ## ⟡ Current Focus
 
 ```yaml
