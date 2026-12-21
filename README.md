@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://izhan.in/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://drive.google.com/file/d/1RhI8KBop2h4t4-ILZaSYohZ0loB53SEN/view?usp=sharing">Résumé</a> &nbsp; · &nbsp;
+  <a href="https://drive.google.com/file/d/13mGVWe7K8_1Q_cBALyGzccOdQIN9eWNG/view?usp=sharing">Résumé</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/mohammed-izhan-i-bb95032b1/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:izhanmohammed08@gmail.com">Email</a>
 </p>
