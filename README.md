@@ -1,311 +1,125 @@
-<div align="center">
+<a href="https://izhan.in/"><img src="izhan.svg" width="100%" alt="Mohammed Izhan I | Full-stack development and applied AI | VIT Vellore"></a>
+
+<p align="center">
+  <a href="https://izhan.in/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://drive.google.com/file/d/1RhI8KBop2h4t4-ILZaSYohZ0loB53SEN/view?usp=sharing">Résumé</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/mohammed-izhan-i-bb95032b1/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:izhanmohammed08@gmail.com">Email</a>
+</p>
+
+I'm **Izhan**, an Integrated M.Tech Software Engineering student at **VIT Vellore**. I build Java and Python backends, React interfaces and AI tools. I want people to be able to check the decisions my software makes. In CreatorFlow, you can trace an answer to a PDF page. In my layout engine, you can see why a layer disappeared.
+
+**Open to roles in backend, full-stack and AI engineering.** [Browse more projects](#more-projects) · [Experience](#experience) · [Technical skills](#technical-skills)
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/IzhanRuaif/CreatorFlow-AI"><img src="creator.svg" width="100%" alt="CreatorFlow AI project preview"></a>
+<p><strong><a href="https://github.com/IzhanRuaif/CreatorFlow-AI">CreatorFlow AI</a></strong></p>
+<p>Search across four PDFs, check page citations and turn source material into a draft.</p>
+<p><sub>React · FastAPI · Gemini · FAISS</sub></p>
+<a href="https://github.com/IzhanRuaif/CreatorFlow-AI">Code</a> · <a href="https://izhanruaif.github.io/CreatorFlow-AI/">Try the demo ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/IzhanRuaif/flam-adaptive-layout-engine"><img src="layout.svg" width="100%" alt="Adaptive Layout Engine project preview"></a>
+<p><strong><a href="https://github.com/IzhanRuaif/flam-adaptive-layout-engine">Adaptive Layout Engine</a></strong></p>
+<p>Test five screen sizes and compare DOM and Canvas previews. Twelve tests check the layout rules.</p>
+<p><sub>TypeScript · React · Canvas · Vitest</sub></p>
+<a href="https://github.com/IzhanRuaif/flam-adaptive-layout-engine">Code</a> · <a href="https://izhanruaif.github.io/flam-adaptive-layout-engine/">Try the playground ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification"><img src="lung.svg" width="100%" alt="Pneumocast project preview"></a>
+<p><strong><a href="https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification">Pneumocast</a></strong></p>
+<p>Compare ResNet-18 with and without attention on lung CT images. Inspect Grad-CAM overlays in this research prototype.</p>
+<p><sub>PyTorch · FastAPI · React</sub></p>
+<a href="https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification">Code</a> · <a href="https://automated-lung-cancer-subtype-class.vercel.app/">View the interface ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing"><img src="audit.svg" width="100%" alt="Deception-Driven Cloud Auditing project preview"></a>
+<p><strong><a href="https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing">Deception-Driven Cloud Auditing</a></strong></p>
+<p>I monitored 10,000+ audit records and used Random Forest and Isolation Forest to flag suspicious activity around decoy files.</p>
+<p><sub>Python · Flask · scikit-learn · AWS</sub></p>
+<a href="https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing">Code</a> · <a href="https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing/blob/main/DEPLOYMENT.md">Deployment notes ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/IzhanRuaif/flam-ai-internship-assignment"><img src="flam.svg" width="100%" alt="Flam AI Research Audit project preview"></a>
+<p><strong><a href="https://github.com/IzhanRuaif/flam-ai-internship-assignment">Flam AI Research Audit</a></strong></p>
+<p>Audit multilingual token costs and GPU throughput. With long prompts, output peaked at batch 24 and fell at 32.</p>
+<p><sub>Python · FLORES · Tokenizers</sub></p>
+<a href="https://github.com/IzhanRuaif/flam-ai-internship-assignment">Code</a> · <a href="https://github.com/IzhanRuaif/flam-ai-internship-assignment/blob/main/partB/corrected_report_section.md">Read the findings ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/IzhanRuaif/FamCare"><img src="family.svg" width="100%" alt="FamCare project preview"></a>
+<p><strong><a href="https://github.com/IzhanRuaif/FamCare">FamCare</a></strong></p>
+<p>Track moods and journal entries over time. Separate family and doctor views support follow-up conversations.</p>
+<p><sub>Java · Spring Boot · PostgreSQL</sub></p>
+<a href="https://github.com/IzhanRuaif/FamCare">Code</a> · <a href="https://github.com/IzhanRuaif/FamCare/tree/main/src/main/java/com/famcare/service">Explore the services ↗</a>
+</td>
+</tr>
+</table>
+
+## More projects
+
+| Area | Project | What you can explore |
+| --- | --- | --- |
+| Computer vision | [YOLOv8 Object Detection](https://github.com/IzhanRuaif/YOLOv8-Object-Detection) | Compare four detectors on the same photo in Streamlit. |
+| Geospatial analysis | [Crime Vision](https://github.com/IzhanRuaif/Crime-Vision-Real-Time-Crime-Prediction-and-Hotspot-Visualization-System) | Map reported incidents and compare K-Means and DBSCAN clusters. |
+| Machine learning | [Rainfall Prediction](https://github.com/IzhanRuaif/Rainfall-Prediction-Using-ML) | Compare three models on Australian weather observations. |
+| Scheduling | [Adaptive Traffic Signals](https://github.com/IzhanRuaif/Smart-Real-Time-Adaptive-Traffic-Signal) | Test emergency priority and fairness at a simulated intersection. |
+| Security | [ThreatSafe](https://github.com/IzhanRuaif/Ransomware) | Review suspicious file activity and quarantine workflows. |
+| Conversational AI | [Mindora](https://github.com/IzhanRuaif/Mindora) | A mental health support chatbot with Flask, Gemini and Supabase. |
+| Computer graphics | [Glassify](https://github.com/IzhanRuaif/Glassify) | Try on 3D eyewear with a webcam and the Jeeliz widget. |
+| Campus events | [FestFusion](https://github.com/IzhanRuaif/FestFusion) | Publish events, manage registrations and collect feedback. |
+| Sports | [SportsFiesta](https://github.com/IzhanRuaif/SportsFiesta) | Register teams, submit scores and calculate event standings. |
+| Web development | [Personal portfolio](https://github.com/IzhanRuaif/izhan-portfolio) | Explore the React and TypeScript behind [izhan.in](https://izhan.in/). |
+
+**Private project · AI Software Engineering Assistant**  
+I built a developer tool that searches a codebase with FAISS and uses Gemini to draft APIs, SQL and unit tests. It pairs React and FastAPI with PostgreSQL and runs in Docker on AWS EC2.
+
+## Experience
+
+**Web Developer Intern · Infyzen Software & IT Solutions** · Remote, 2025  
+I worked on [Wholesale Abaya Hijabs](https://wholesaleabayahijabs.in/), a B2B storefront with 500+ products. In a four-person team, I built reusable React and TypeScript components, integrated REST APIs and reduced API response handling time by 30%.
+
+**Freelance Web Developer · OSSVVEL Tiles** · Remote, Feb–Mar 2025  
+I designed and delivered an [eight-page product catalog](https://ossvveltiles.com/). Lazy loading and asset optimization cut page load time by 40%. I also handled mobile layouts and on-page SEO.
+
+## Education and recognition
+
+**Vellore Institute of Technology, Vellore** · Integrated M.Tech in Software Engineering · CGPA 7.6  
+Coursework includes distributed computing, cloud architecture, network security and advanced data structures.
+
+- **BitNBuild 2024** — National finalist and first in Tamil Nadu in a field of 200+ teams.
+- **FamCare** — Filed a provisional patent application for the family health management concept.
+- **EY Techathon 5.0** — Qualified for Round 1.
+- **Neural Nexus** — Participated in the AI/ML hackathon at Elevate 2024.
+- **Infosys Springboard** — Advanced Exploratory Data Analysis certification.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Mohammed%20Izhan%20I&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%2F%20GenAI%20Developer&descAlignY=55&descSize=20" width="100%"/>
+## Technical skills
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?weight=600&size=24&duration=4000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&lines=%C2%A0%C2%A0Backend+Engineer+%C2%B7+Java+%26+Spring+Boot%C2%A0%C2%A0;%C2%A0%C2%A0GenAI+Developer+%C2%B7+LangChain+%26+RAG%C2%A0%C2%A0;%C2%A0%C2%A0Full-Stack+Developer+%C2%B7+React+%26+REST+APIs%C2%A0%C2%A0;%C2%A0%C2%A0Building+production-grade+software%C2%A0%C2%A0" alt="Typing SVG" />
-</a>
+<img src="https://skillicons.dev/icons?i=java,python,ts,js,react,spring,fastapi,postgres,aws,docker&amp;theme=dark" alt="Java, Python, TypeScript, JavaScript, React, Spring, FastAPI, PostgreSQL, AWS and Docker" width="470">
 
-<br/>
+| Area | Tools and techniques |
+| --- | --- |
+| Languages and UI | Java, Python, TypeScript, JavaScript, HTML, CSS, React, Tailwind CSS, Bootstrap, Vite |
+| Backend and data | Spring Boot, FastAPI, Flask, Node.js, Express, REST APIs, PostgreSQL, MongoDB, Supabase, Firebase |
+| AI and ML | PyTorch, scikit-learn, Gemini API, LangChain, FAISS, retrieval-augmented generation, multilingual embeddings and text-to-speech |
+| Infrastructure | AWS EC2, Docker, Linux, Nginx, Git, GitHub Actions, Postman |
 
-![Education](https://img.shields.io/badge/M.Tech-Software%20Engineering-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)
-![University](https://img.shields.io/badge/VIT%20Vellore-CGPA%207.6-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)
-![Location](https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-4C1D95?style=for-the-badge&logo=googlemaps&logoColor=white)
+**Currently exploring** how to evaluate retrieval quality, coordinate AI agents and design distributed services with Spring Boot.
 
-<br/>
+## GitHub activity
 
-<a href="https://www.izhan.in/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:izhanmohammed08@gmail.com"><img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/IzhanRuaif"><img src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white"/></a>
+[![GitHub activity snapshot from January 1 to December 21, 2026. 204 contributions.](activity.svg)](https://github.com/IzhanRuaif?tab=overview)
 
-</div>
+[All repositories](https://github.com/IzhanRuaif?tab=repositories) · [Current activity](https://github.com/IzhanRuaif?tab=overview)
 
-<br/>
+---
 
-## ⟡ About Me
-
-```yaml
-name: "Mohammed Izhan I"
-role: "Software Engineer · GenAI Developer · Full-Stack Engineer"
-education: "M.Tech Integrated Software Engineering @ VIT Vellore"
-focus:
-  - Scalable backend systems (Java · Spring Boot · PostgreSQL)
-  - Generative AI & LLM-powered applications (RAG · LangChain · Gemini API)
-  - Full-stack product engineering (React.js · REST APIs · TypeScript)
-mindset: "Ship reliable, production-grade software — end to end."
-```
-
-I'm a Software Engineering postgraduate who builds **scalable, production-ready backend systems** using Java, Spring Boot, and PostgreSQL, paired with full-stack delivery through React.js and REST APIs. My work spans classic software engineering — OOP, DSA, and System Design — as well as the emerging Generative AI stack, where I design **RAG pipelines, LLM integrations, and multilingual AI workflows** using LangChain, FAISS, and the Gemini API. I containerize and deploy applications on **AWS EC2 with Docker**, and collaborate in Agile teams with Git-based version control to ship maintainable code.
-
-<div align="center">
-
-**🎯 Open To:** Software Engineering Roles · Backend Engineering · GenAI / AI Engineering · Full-Stack Development
-
-</div>
-
-<br/>
-
-## ⟡ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Skills](https://skillicons.dev/icons?i=java,python,js,ts,html,css&theme=dark)
-
-**Frontend**
-
-![Skills](https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite&theme=dark)
-
-**Backend & Databases**
-
-![Skills](https://skillicons.dev/icons?i=spring,fastapi,flask,nodejs,express,postgres,mongodb,firebase&theme=dark)
-
-**Cloud, DevOps & Tooling**
-
-![Skills](https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github,postman,vscode&theme=dark)
-
-</div>
-
-<br/>
-
-## ⟡ AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|:--|:--:|:--|
-| **Generative AI & LLMs** | ●●●●○ | Gemini API, Prompt Engineering, LLM Integration, AI Workflows |
-| **RAG & Retrieval** | ●●●●○ | LangChain, FAISS Vector Search, Document Intelligence Pipelines |
-| **Multilingual & Speech AI** | ●●●○○ | Text-to-Speech (TTS), Multilingual Content Generation, Embeddings |
-| **Classical ML** | ●●●○○ | Scikit-learn, Random Forest, Isolation Forest, Feature Engineering |
-| **Applied Security AI** | ●●●○○ | Anomaly Detection, Behavioral Modeling on Audit Logs |
-
-</div>
-
-<br/>
-
-## ⟡ Featured Projects
-
-<details open>
-<summary><b>🧠 CreatorFlow AI — Enterprise AI Platform for Content Creation & Multilingual TTS</b></summary>
-<br/>
-
-Enterprise-grade Generative AI platform for content creation, localization, and text-to-speech, built around a retrieval-augmented generation pipeline for accurate document intelligence.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | React.js, TypeScript, FastAPI, Python, Gemini API, LangChain, PostgreSQL, FAISS, Docker, AWS EC2 |
-| **Scale** | Enterprise-oriented multi-module AI platform |
-| **Performance** | RAG pipeline via LangChain + FAISS for accurate, low-latency document retrieval |
-| **Security** | PostgreSQL-backed persistence with containerized, isolated deployment |
-| **Impact** | Unified content creation, localization & TTS into one AI-native platform |
-| **Repository** | [GitHub](https://github.com/IzhanRuaif) |
-
-Built and deployed end-to-end, from REST API design with FastAPI to a responsive React.js + TypeScript frontend, containerized with Docker and hosted on AWS EC2.
-
-</details>
-
-<details>
-<summary><b>🤖 AI Software Engineering Assistant — Developer Productivity Platform</b></summary>
-<br/>
-
-An AI-powered developer productivity assistant for repository analysis, API creation, and automated unit test generation.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | React.js, TypeScript, FastAPI, Python, Gemini API, LangChain, PostgreSQL, FAISS, Docker, AWS EC2 |
-| **Scale** | Full-stack AI assistant handling concurrent developer requests |
-| **Performance** | Semantic codebase understanding via FAISS vector search |
-| **Security** | Isolated containerized deployment on AWS EC2 |
-| **Impact** | Automated code intelligence, reliable code & SQL generation via Gemini API |
-| **Repository** | [GitHub](https://github.com/IzhanRuaif) |
-
-Combines a FastAPI backend with a React.js frontend, using prompt engineering and semantic search to accelerate developer workflows.
-
-</details>
-
-<details>
-<summary><b>💙 Mindora — AI-Powered Mental Health Support Platform</b></summary>
-<br/>
-
-A mental health support web application delivering empathetic, AI-generated conversational responses.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | Flask, Python, Supabase, Gemini API |
-| **Scale** | Full user registration & session-managed support platform |
-| **Performance** | Real-time conversational responses via Gemini API |
-| **Security** | Secure authentication & state management through Supabase |
-| **Impact** | AI-assisted, empathetic mental health support experience |
-| **Repository** | [GitHub](https://github.com/IzhanRuaif) |
-
-Flask backend manages user data and application state through Supabase for a reliable, secure AI-assisted experience.
-
-</details>
-
-<details>
-<summary><b>🛡️ Deception-Driven Cloud Auditing</b></summary>
-<br/>
-
-A scalable cloud security auditing platform enabling real-time monitoring and detection of unauthorized access via honey-token files.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | Python, Flask, Docker, AWS EC2, Scikit-learn |
-| **Scale** | Monitored 10,000+ audit log records |
-| **Performance** | Automated threat detection using Random Forest & Isolation Forest |
-| **Security** | Nginx reverse proxy + systemd services for a hardened, production-grade setup |
-| **Impact** | Reliable, data-driven detection of unauthorized cloud access |
-| **Repository** | [GitHub](https://github.com/IzhanRuaif) |
-
-Containerized with Docker and deployed on AWS EC2 behind an Nginx reverse proxy for secure, production-grade delivery.
-
-</details>
-
-<details>
-<summary><b>🏥 FamCare — Family Health Management System</b></summary>
-<br/>
-
-A Spring Boot healthcare management system for patient records, appointments, and prescriptions — with a filed provisional patent.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | Java, Spring Boot, PostgreSQL, Thymeleaf |
-| **Scale** | 8 interconnected normalized relational tables |
-| **Performance** | Optimized RESTful APIs for reliable data access |
-| **Security** | Spring Security-based authentication & authorization |
-| **Impact** | Provisional patent filed for the underlying concept |
-| **Repository** | [GitHub](https://github.com/IzhanRuaif) |
-
-Applies MVC architecture and OOP principles for a scalable, maintainable healthcare backend.
-
-</details>
-
-<details>
-<summary><b>🏆 SportsFiesta — Sports Tournament Management Platform</b></summary>
-<br/>
-
-A full-stack MERN platform for tournament management, live scoring, and event scheduling.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | React.js, Node.js, Express.js, MongoDB |
-| **Scale** | Real-time dashboards for multi-event tournaments |
-| **Performance** | Optimized API & database operations for backend response times |
-| **Security** | Secure authentication with CRUD-based REST APIs |
-| **Impact** | Live score tracking & event scheduling for tournament organizers |
-| **Repository** | [GitHub](https://github.com/IzhanRuaif) |
-
-Custom MongoDB schemas power real-time dashboards for scheduling and scoring.
-
-</details>
-
-<details>
-<summary><b>👓 Glassify — E-Commerce Eyewear with 3D Virtual Try-On</b></summary>
-<br/>
-
-A React-based e-commerce platform featuring real-time 3D virtual try-on for eyewear.
-
-| Attribute | Detail |
-|:--|:--|
-| **Stack** | React.js, JavaScript, Vite, OpenCV |
-| **Scale** | 50+ supported eyewear models |
-| **Performance** | 25% improvement in webcam frame accuracy via OpenCV |
-| **Security** | Modular authentication across 6 reusable component modules |
-| **Impact** | Enhanced UX across catalog, authentication & checkout flows |
-| **Repository** | [GitHub](https://github.com/IzhanRuaif) |
-
-Structured into reusable modules spanning authentication, catalog, and checkout.
-
-</details>
-
-<br/>
-
-## ⟡ Experience
-
-<div>
-
-**Web Developer Intern** · Infyzen Software & IT Solutions *(Remote)*
-`Jun 2025 – Jul 2025`
-
-Engineered and deployed a production-ready B2B e-commerce platform supporting 500+ product SKUs.
-
-- Built a scalable frontend architecture integrating REST APIs using React.js and TypeScript
-- Improved API response efficiency by 30% through optimized data-fetching and reusable component design
-- Collaborated within a four-member Agile team using Git-based version control across releases
-
-`React.js` `TypeScript` `REST APIs` `Agile` `Git`
-
-<br/>
-
-**Freelance Web Developer** · OSSVVEL Tiles *(Remote)*
-`Feb 2025 – Mar 2025`
-
-Independently owned the full development lifecycle of a responsive, SEO-optimized business website.
-
-- Delivered an end-to-end responsive, SEO-optimized site for a local client
-- Reduced page load time by 40% via lazy loading, image optimization, and efficient asset management
-
-`HTML5` `CSS3` `SEO` `Performance Optimization`
-
-</div>
-
-<br/>
-
-## ⟡ Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|:--|:--|
-| 🏅 **Provisional Patent Filed** | FamCare – Family Health Management System |
-| 🥇 **BitNBuild 2024** | National Finalist · Ranked #1 in Tamil Nadu among 200+ teams |
-| 🎖️ **EY Techathon 5.0** | Qualified for Round 1 |
-| 🧩 **Neural Nexus AI/ML Hackathon** | Elevate 2024 Participant |
-
-</div>
-
-<br/>
-
-## ⟡ Current Focus
-
-```yaml
-learning:
-  - Advanced RAG architectures & agentic AI workflows
-  - System Design at scale for distributed backend systems
-building:
-  - GenAI-powered developer tools using FastAPI & LangChain
-  - Production-grade Spring Boot microservices
-exploring:
-  - Multi-agent LLM orchestration
-  - Vector databases beyond FAISS (Pinecone, Weaviate)
-open_to:
-  - Software Engineering / Backend Engineering roles
-  - GenAI & AI Engineering roles
-  - Full-Stack Development opportunities
-```
-
-<br/>
-
-## ⟡ Connect With Me
-
-<div align="center">
-
-<a href="mailto:izhanmohammed08@gmail.com"><img src="https://img.shields.io/badge/Gmail-5B21B6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/IzhanRuaif"><img src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.izhan.in/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-*"Great software is built at the intersection of solid engineering and thoughtful intelligence."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
-
-</div>
+**Have a project or role in mind?** Reach me at [izhanmohammed08@gmail.com](mailto:izhanmohammed08@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/mohammed-izhan-i-bb95032b1/).
