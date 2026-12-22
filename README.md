@@ -1,6 +1,6 @@
 <a href="https://izhan.in/"><img src="izhan.svg" width="100%" alt="Mohammed Izhan I | Full-stack development and applied AI | VIT Vellore"></a>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;pause=1400&amp;color=06B6D4&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=44&amp;lines=Tracing+AI+answers+back+to+PDF+pages;Fitting+one+ad+to+five+screen+sizes;Comparing+token+costs+across+languages" alt="PDF search, adaptive layouts and multilingual AI research"></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;pause=1400&amp;color=06B6D4&amp;center=true&amp;vCenter=true&amp;width=680&amp;height=44&amp;lines=Full-Stack+Developer+%7C+AI+%26+ML+Enthusiast;Building+scalable+web+applications;Developing+intelligent+AI-powered+solutions;Exploring+cloud+security+and+system+design;Turning+complex+problems+into+practical+solutions" alt="Full-Stack Developer | AI &amp; ML Enthusiast"></p>
 <p align="center"><a href="https://izhan.in/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-008AA4?style=flat-square&amp;logo=vercel&amp;logoColor=white"></a> <a href="https://drive.google.com/file/d/13mGVWe7K8_1Q_cBALyGzccOdQIN9eWNG/view?usp=sharing"><img alt="Resume" src="https://img.shields.io/badge/Resume-334466?style=flat-square&amp;logo=googledrive&amp;logoColor=white"></a> <a href="https://www.linkedin.com/in/mohammed-izhan-i-bb95032b1/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a> <a href="mailto:izhanmohammed08@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-C54037?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a></p>
 <p align="center">I’m Izhan, an Integrated M.Tech student in Software Engineering at <b>VIT Vellore</b>.<br>I build React interfaces, Java and Python APIs, and AI tools with traceable answers.<br><b>Open to backend, full-stack and AI engineering roles.</b></p>
 
@@ -16,14 +16,14 @@
 <td width="50%" valign="top">
 <a href="https://github.com/IzhanRuaif/CreatorFlow-AI"><img src="creator.svg" width="100%" alt="CreatorFlow AI project preview"></a>
 <p><strong><a href="https://github.com/IzhanRuaif/CreatorFlow-AI">CreatorFlow AI</a></strong></p>
-<p>Search across four PDFs, check page citations and turn source material into a draft.</p>
+<p>Search across PDFs, draft content with AI and check each answer against the page it came from.</p>
 <p><sub>React · FastAPI · Gemini · FAISS</sub></p>
 <a href="https://github.com/IzhanRuaif/CreatorFlow-AI">Code</a> · <a href="https://izhanruaif.github.io/CreatorFlow-AI/">Try the demo ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/IzhanRuaif/flam-adaptive-layout-engine"><img src="layout.svg" width="100%" alt="Adaptive Layout Engine project preview"></a>
 <p><strong><a href="https://github.com/IzhanRuaif/flam-adaptive-layout-engine">Adaptive Layout Engine</a></strong></p>
-<p>Test five screen sizes and compare DOM and Canvas previews. Twelve tests check the layout rules.</p>
+<p>Automatically adapts a design to different screen sizes and shows why each element moved or disappeared.</p>
 <p><sub>TypeScript · React · Canvas · Vitest</sub></p>
 <a href="https://github.com/IzhanRuaif/flam-adaptive-layout-engine">Code</a> · <a href="https://izhanruaif.github.io/flam-adaptive-layout-engine/">Try the playground ↗</a>
 </td>
@@ -32,14 +32,14 @@
 <td width="50%" valign="top">
 <a href="https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification"><img src="lung.svg" width="100%" alt="Pneumocast project preview"></a>
 <p><strong><a href="https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification">Pneumocast</a></strong></p>
-<p>Compare ResNet-18 with and without attention on lung CT images. Inspect Grad-CAM overlays in this research prototype.</p>
+<p>A research prototype that classifies lung cancer subtypes from CT scans and highlights the areas that influenced each prediction.</p>
 <p><sub>PyTorch · FastAPI · React</sub></p>
 <a href="https://github.com/IzhanRuaif/Automated-Lung-Cancer-Subtype-Classification">Code</a> · <a href="https://automated-lung-cancer-subtype-class.vercel.app/">View the interface ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing"><img src="audit.svg" width="100%" alt="Deception-Driven Cloud Auditing project preview"></a>
 <p><strong><a href="https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing">Deception-Driven Cloud Auditing</a></strong></p>
-<p>Compare Random Forest and Isolation Forest scores for suspicious access to decoy files.</p>
+<p>Flags suspicious access to decoy files so security teams can investigate unusual activity in the cloud.</p>
 <p><sub>Python · Flask · scikit-learn · AWS</sub></p>
 <a href="https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing">Code</a> · <a href="https://github.com/IzhanRuaif/Deception-Driven-Cloud-Auditing/blob/main/DEPLOYMENT.md">Deployment notes ↗</a>
 </td>
@@ -48,14 +48,14 @@
 <td width="50%" valign="top">
 <a href="https://github.com/IzhanRuaif/flam-ai-internship-assignment"><img src="flam.svg" width="100%" alt="Flam AI Research Audit project preview"></a>
 <p><strong><a href="https://github.com/IzhanRuaif/flam-ai-internship-assignment">Flam AI Research Audit</a></strong></p>
-<p>Compare token costs across languages. For long prompts, throughput peaked at batch 24 and fell at 32.</p>
+<p>I studied how language affects the cost of processing text and how efficiently GPUs handle multiple AI requests at once.</p>
 <p><sub>Python · FLORES · Tokenizers</sub></p>
 <a href="https://github.com/IzhanRuaif/flam-ai-internship-assignment">Code</a> · <a href="https://github.com/IzhanRuaif/flam-ai-internship-assignment/blob/main/partB/corrected_report_section.md">Read the findings ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/IzhanRuaif/FamCare"><img src="family.svg" width="100%" alt="FamCare project preview"></a>
 <p><strong><a href="https://github.com/IzhanRuaif/FamCare">FamCare</a></strong></p>
-<p>Track moods and journal entries over time. Separate family and doctor views support follow-up conversations.</p>
+<p>Helps families track mood changes and journal entries, with separate views for family members and doctors.</p>
 <p><sub>Java · Spring Boot · PostgreSQL</sub></p>
 <a href="https://github.com/IzhanRuaif/FamCare">Code</a> · <a href="https://github.com/IzhanRuaif/FamCare/tree/main/src/main/java/com/famcare/service">Explore the services ↗</a>
 </td>
@@ -67,19 +67,19 @@
 
 | Area | Project | What you can explore |
 | --- | --- | --- |
-| Computer vision | [YOLOv8 Object Detection](https://github.com/IzhanRuaif/YOLOv8-Object-Detection) | Compare four detectors on the same photo in Streamlit. |
-| Geospatial analysis | [Crime Vision](https://github.com/IzhanRuaif/Crime-Vision-Real-Time-Crime-Prediction-and-Hotspot-Visualization-System) | Map reported incidents and compare K-Means and DBSCAN clusters. |
-| Machine learning | [Rainfall Prediction](https://github.com/IzhanRuaif/Rainfall-Prediction-Using-ML) | Compare three models on Australian weather observations. |
-| Scheduling | [Adaptive Traffic Signals](https://github.com/IzhanRuaif/Smart-Real-Time-Adaptive-Traffic-Signal) | Test emergency priority and fairness at a simulated intersection. |
-| Security | [ThreatSafe](https://github.com/IzhanRuaif/Ransomware) | Review suspicious file activity and quarantine workflows. |
-| Conversational AI | [Mindora](https://github.com/IzhanRuaif/Mindora) | A mental health support chatbot with Flask, Gemini and Supabase. |
-| Computer graphics | [Glassify](https://github.com/IzhanRuaif/Glassify) | Try on 3D eyewear with a webcam and the Jeeliz widget. |
+| Computer vision | [YOLOv8 Object Detection](https://github.com/IzhanRuaif/YOLOv8-Object-Detection) | See which objects four AI models detect in the same photo and how quickly each model responds. |
+| Geospatial analysis | [Crime Vision](https://github.com/IzhanRuaif/Crime-Vision-Real-Time-Crime-Prediction-and-Hotspot-Visualization-System) | Map reported incidents across Indian cities and explore how hotspots change over time. |
+| Machine learning | [Rainfall Prediction](https://github.com/IzhanRuaif/Rainfall-Prediction-Using-ML) | Use Australian weather data to predict whether it will rain tomorrow. |
+| Scheduling | [Adaptive Traffic Signals](https://github.com/IzhanRuaif/Smart-Real-Time-Adaptive-Traffic-Signal) | Simulate how traffic lights respond to congestion and approaching emergency vehicles. |
+| Security | [ThreatSafe](https://github.com/IzhanRuaif/Ransomware) | Monitor suspicious file changes and quarantine potential ransomware threats. |
+| Conversational AI | [Mindora](https://github.com/IzhanRuaif/Mindora) | Chat with an AI assistant for mental health support and revisit past conversations. |
+| Computer graphics | [Glassify](https://github.com/IzhanRuaif/Glassify) | Try on virtual glasses that follow your face as you move in front of a webcam. |
 | Campus events | [FestFusion](https://github.com/IzhanRuaif/FestFusion) | Publish events, manage registrations and collect feedback. |
 | Sports | [SportsFiesta](https://github.com/IzhanRuaif/SportsFiesta) | Register teams, submit scores and calculate event standings. |
 | Web development | [Personal portfolio](https://github.com/IzhanRuaif/izhan-portfolio) | Explore the React and TypeScript behind [izhan.in](https://izhan.in/). |
 
 **Private project · AI Software Engineering Assistant**  
-I built a developer tool that searches a codebase with FAISS and uses Gemini to draft APIs, SQL and unit tests. It pairs React and FastAPI with PostgreSQL and runs in Docker on AWS EC2.
+I built a tool that searches a developer’s codebase and uses relevant examples to draft APIs, SQL queries and unit tests. It runs on AWS EC2 with React, FastAPI, PostgreSQL and Docker.
 
 </details>
 
@@ -96,7 +96,7 @@ In the full app, each passage keeps its page number so readers can check the ans
 
 <a href="https://github.com/IzhanRuaif/flam-adaptive-layout-engine"><img src="resolver.svg" width="100%" alt="The resolver reads layer priorities and screen dimensions, then passes shared layout bounds to DOM and Canvas renderers."></a>
 
-Try **Narrow kiosk** in the [playground](https://izhanruaif.github.io/flam-adaptive-layout-engine/). The logo needs 40 pixels of height and gets about 27. The engine hides it and keeps the other four layers visible.
+Try **Narrow kiosk** in the [playground](https://izhanruaif.github.io/flam-adaptive-layout-engine/). When the logo no longer fits, the engine hides it and keeps the other elements visible. Open **Decisions** to see why.
 
 <h2 align="center">💼 Experience</h2>
 
