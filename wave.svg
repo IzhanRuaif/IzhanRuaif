@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle"><g transform="translate(1000 90) scale(-1 -.35)"><defs><linearGradient id="sea" x2="1" y2=".4"><stop stop-color="#0b142c"/><stop offset=".52" stop-color="#103962"/><stop offset="1" stop-color="#009fb2"/></linearGradient><pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a1faff" opacity=".19"/></pattern></defs>
+<path fill="#27dadd" opacity=".38" d="M0 0H1000V206Q885 151 655 218T0 190Z"/>
+<path fill="#1498bd" opacity=".6" d="M0 0H1000V206Q862 167 620 218T0 177Z"/>
+<path id="crest" fill="url(#sea)" d="M0 0H1000V182C744 136 590 284 264 214Q100 177 0 205Z"/>
+<path fill="url(#dots)" d="M0 0H1000V182C744 136 590 284 264 214Q100 177 0 205Z"/></g></svg>
